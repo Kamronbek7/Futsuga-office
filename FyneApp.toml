@@ -1,0 +1,14 @@
+[Details]
+  Icon = "assets/futsuga-office.png"
+  Name = "Futsuga Office"
+  ID = "uz.inviprog.futsugaoffice"
+  Version = "0.1.0"
+  Build = 1
+
+[LinuxAndBSD]
+  GenericName = "Office Automation"
+  Categories = ["Office"]
+  Comment = "Fayllar bilan ishlash va hujjatlarni avtomatlashtirish"
+
+[Windows]
+  WebView2 = "download"

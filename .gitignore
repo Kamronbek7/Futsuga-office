@@ -1,0 +1,4 @@
+/dist/
+*.exe
+*.syso
+/assets/icon-source.png
