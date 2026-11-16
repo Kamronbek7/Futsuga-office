@@ -35,7 +35,7 @@ func MergePDFAndImages(inputs []string, output string) error {
 			}
 			parts = append(parts, part)
 		default:
-			return fmt.Errorf("qo‘llab-quvvatlanmaydigan fayl: %s", filepath.Base(input))
+			return fmt.Errorf("qöllab-quvvatlanmaydigan fayl: %s", filepath.Base(input))
 		}
 	}
 	if len(parts) == 1 {

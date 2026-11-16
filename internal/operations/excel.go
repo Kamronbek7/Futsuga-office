@@ -46,7 +46,7 @@ func InspectExcel(path string) (TableInfo, error) {
 		return TableInfo{}, err
 	}
 	if len(rows) == 0 {
-		return TableInfo{}, fmt.Errorf("jadval bo‘sh")
+		return TableInfo{}, fmt.Errorf("jadval bösh")
 	}
 	return TableInfo{Sheet: sheets[0], Headers: rows[0], Rows: len(rows) - 1}, nil
 }
@@ -79,7 +79,7 @@ func MergeExcel(files []string, output string) error {
 		rows, err := f.GetRows(sheets[0])
 		f.Close()
 		if err != nil || len(rows) == 0 {
-			return fmt.Errorf("%s: o‘qiladigan jadval topilmadi", filepath.Base(path))
+			return fmt.Errorf("%s: öqiladigan jadval topilmadi", filepath.Base(path))
 		}
 		headers := make([]string, len(rows[0]))
 		for i, h := range rows[0] {
@@ -163,11 +163,11 @@ func FillExcel(plan FillPlan, output string) (int, error) {
 	sourceSheet := source.GetSheetList()[0]
 	targetRows, err := target.GetRows(targetSheet)
 	if err != nil || len(targetRows) == 0 {
-		return 0, fmt.Errorf("maqsad jadval bo‘sh")
+		return 0, fmt.Errorf("maqsad jadval bösh")
 	}
 	sourceRows, err := source.GetRows(sourceSheet)
 	if err != nil || len(sourceRows) == 0 {
-		return 0, fmt.Errorf("manba jadval bo‘sh")
+		return 0, fmt.Errorf("manba jadval bösh")
 	}
 	targetCols := headerPositions(targetRows[0])
 	sourceCols := headerPositions(sourceRows[0])

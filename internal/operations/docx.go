@@ -141,7 +141,7 @@ func readTabularData(path string) ([]string, [][]string, error) {
 		defer f.Close()
 		rows, err := csv.NewReader(f).ReadAll()
 		if err != nil || len(rows) == 0 {
-			return nil, nil, fmt.Errorf("CSV jadvalini o‘qish: %w", err)
+			return nil, nil, fmt.Errorf("CSV jadvalini öqish: %w", err)
 		}
 		return rows[0], rows[1:], nil
 	}
@@ -152,11 +152,11 @@ func readTabularData(path string) ([]string, [][]string, error) {
 	defer f.Close()
 	sheets := f.GetSheetList()
 	if len(sheets) == 0 {
-		return nil, nil, fmt.Errorf("Excel varag‘i topilmadi")
+		return nil, nil, fmt.Errorf("Excel varaği topilmadi")
 	}
 	rows, err := f.GetRows(sheets[0])
 	if err != nil || len(rows) == 0 {
-		return nil, nil, fmt.Errorf("Excel jadvalini o‘qish: %w", err)
+		return nil, nil, fmt.Errorf("Excel jadvalini öqish: %w", err)
 	}
 	return rows[0], rows[1:], nil
 }

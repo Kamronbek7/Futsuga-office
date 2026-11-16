@@ -20,7 +20,7 @@ func EnsureOutput(path string, allowedExt ...string) error {
 		}
 	}
 	if !valid {
-		return fmt.Errorf("natija kengaytmasi noto‘g‘ri: %s", ext)
+		return fmt.Errorf("natija kengaytmasi notöğri: %s", ext)
 	}
 	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
 		return err
